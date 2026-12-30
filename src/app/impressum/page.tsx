@@ -3,6 +3,7 @@ import { constructMetadata } from '@/lib/metadata';
 export const metadata = constructMetadata({
     title: 'Impressum (Legal Notice)',
     description: 'Legal information about the website owner of TimeSwitchr.',
+    urlPath: '/impressum',
 });
 
 import BackButton from "@/components/BackButton";

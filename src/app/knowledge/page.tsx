@@ -4,6 +4,7 @@ import styles from './Knowledge.module.css';
 export const metadata = constructMetadata({
     title: 'Time Zone Knowledge Base | Professional Guide',
     description: 'A deep dive into how time zones work, the mechanics of conversion, and why precise time management is critical for global remote teams.',
+    urlPath: '/knowledge',
 });
 
 import BackButton from '@/components/BackButton';

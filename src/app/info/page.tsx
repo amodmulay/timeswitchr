@@ -4,6 +4,7 @@ import InfoSection from '@/components/InfoSection';
 export const metadata = constructMetadata({
     title: 'Why Use TimeSwitchr? FAQ & Tips | TimeSwitchr',
     description: 'Learn why TimeSwitchr is the best choice for global teams. Frequently asked questions about UTC, DST, and tips for cross-continental scheduling.',
+    urlPath: '/info',
 });
 
 import BackButton from '@/components/BackButton';

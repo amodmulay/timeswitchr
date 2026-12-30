@@ -3,6 +3,7 @@ import { constructMetadata } from '@/lib/metadata';
 export const metadata = constructMetadata({
     title: 'Technologies & Open Source Stack | TimeSwitchr',
     description: 'Explore the modern technology stack behind TimeSwitchr: Next.js, TypeScript, Luxon, and more. Open source timezone conversion architecture.',
+    urlPath: '/stack',
 });
 
 import BackButton from "@/components/BackButton";

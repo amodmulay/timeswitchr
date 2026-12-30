@@ -1,3 +1,4 @@
+import { SITE_URL } from '@/lib/site';
 import { parseSlug } from '@/lib/time';
 import HomeContainer from '@/components/HomeContainer';
 import { Metadata } from 'next';
@@ -91,13 +92,13 @@ export default async function PresetPage({ params }: PageProps) {
                                     '@type': 'ListItem',
                                     'position': 1,
                                     'name': 'Home',
-                                    'item': 'https://timeswitchr.com'
+                                    'item': SITE_URL
                                 },
                                 {
                                     '@type': 'ListItem',
                                     'position': 2,
                                     'name': title,
-                                    'item': `https://timeswitchr.com/${slug}`
+                                    'item': `${SITE_URL}/${slug}`
                                 }
                             ]
                         }

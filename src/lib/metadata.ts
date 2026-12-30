@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { SITE_URL } from './site';
 
 interface MetadataProps {
     title?: string;
@@ -9,7 +10,6 @@ interface MetadataProps {
 
 const DEFAULT_TITLE = 'Time Zone Converter | Fast, Minimalist & Professional';
 const DEFAULT_DESC = 'TimeSwitchr is a professional time zone converter for global teams. Effortlessly convert between CET, ET, PT, and UTC with zero clicks and absolute precision.';
-const BASE_URL = 'https://timeswitchr.com';
 
 export function constructMetadata({
     title = DEFAULT_TITLE,
@@ -18,7 +18,7 @@ export function constructMetadata({
     ogImage = '/opengraph-image'
 }: MetadataProps = {}): Metadata {
     const fullTitle = title.includes('TimeSwitchr') ? title : `${title} | TimeSwitchr`;
-    const fullUrl = `${BASE_URL}${urlPath}`;
+    const fullUrl = `${SITE_URL}${urlPath}`;
 
     return {
         title: fullTitle,

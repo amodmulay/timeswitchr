@@ -3,6 +3,7 @@ import { constructMetadata } from '@/lib/metadata';
 export const metadata = constructMetadata({
     title: 'Privacy Policy',
     description: 'Information about how TimeSwitchr handles your data.',
+    urlPath: '/privacy',
 });
 
 import BackButton from "@/components/BackButton";
