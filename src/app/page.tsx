@@ -1,5 +1,6 @@
 import HomeContainer from '@/components/HomeContainer';
 import { constructMetadata } from '@/lib/metadata';
+import { SITE_URL } from '@/lib/site';
 
 export const metadata = constructMetadata();
 
@@ -8,10 +9,10 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     'name': 'TimeSwitchr',
-    'url': 'https://timeswitchr.com',
+    'url': SITE_URL,
     'potentialAction': {
       '@type': 'SearchAction',
-      'target': 'https://timeswitchr.com/{search_term_string}',
+      'target': `${SITE_URL}/{search_term_string}`,
       'query-input': 'required name=search_term_string'
     },
     'description': 'Fast, minimalist time zone converter.'
@@ -21,8 +22,8 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     'name': 'TimeSwitchr',
-    'url': 'https://timeswitchr.com',
-    'logo': 'https://timeswitchr.com/opengraph-image',
+    'url': SITE_URL,
+    'logo': `${SITE_URL}/opengraph-image`,
   };
 
   return (

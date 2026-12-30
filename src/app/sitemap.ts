@@ -1,8 +1,9 @@
 import { MetadataRoute } from 'next'
+import { SITE_URL } from '@/lib/site'
 import { COMMON_TIMEZONES } from '@/lib/time'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://timeswitchr.com'
+    const baseUrl = SITE_URL
     const now = new Date()
 
     // Base routes

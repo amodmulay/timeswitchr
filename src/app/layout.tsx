@@ -3,12 +3,13 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
 import ConsentBanner from "@/components/ConsentBanner";
+import { SITE_URL } from "@/lib/site";
 import { Analytics } from '@vercel/analytics/react';
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || "https://timeswitchr.com"),
+  metadataBase: new URL(SITE_URL),
   title: "Time Zone Converter | Fast, Minimalist & Professional",
   description: "TimeSwitchr is a professional time zone converter for global teams. Effortlessly convert between CET, ET, PT, and UTC with zero clicks and absolute precision.",
   manifest: "/manifest.webmanifest",
