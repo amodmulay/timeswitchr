@@ -14,7 +14,7 @@ export default function Footer() {
                     <a href="/impressum">Impressum</a>
                     <a href="/privacy">Privacy</a>
                     <a href="/stack">Stack</a>
-                    <a href="mailto:themvpletter@gmail.com">Contact</a>
+                    <a href="mailto:admin@amodmulay.com">Contact</a>
                 </nav>
                 <div style={{ display: 'flex', justifyContent: 'center', gap: '1.25rem', fontSize: '0.75rem', opacity: 0.8, marginBottom: '1rem' }}>
                     <span>Partners:</span>

@@ -14,6 +14,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'daily',
             priority: 1,
         },
+        ...['/impressum', '/privacy'].map(path => ({
+            url: `${baseUrl}${path}`,
+            lastModified: now,
+            changeFrequency: 'yearly' as const,
+            priority: 0.2,
+        })),
     ]
 
     // Generate popular conversion routes (e.g., IST to CET)
