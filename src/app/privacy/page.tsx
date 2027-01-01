@@ -73,9 +73,17 @@ export default function PrivacyPage() {
                     correction or deletion of this data.
                 </p>
 
-                <h2 className="mt-8">5. Contact</h2>
+                <h2 className="mt-8">6. Controller and Contact</h2>
                 <p>
-                    For any privacy-related questions, please contact the website owner listed in my Impressum.
+                    The controller under the GDPR is:<br />
+                    LST Amod Mulay<br />
+                    Pippinger Str. 105<br />
+                    81247 München, Germany
+                </p>
+                <p className="mt-4">
+                    For any privacy-related questions or requests, write to{' '}
+                    <a href="mailto:admin@amodmulay.com" style={{ textDecoration: 'underline' }}>admin@amodmulay.com</a>.
+                    See also the <a href="/impressum" style={{ textDecoration: 'underline' }}>Impressum</a>.
                 </p>
             </section>
         </main>

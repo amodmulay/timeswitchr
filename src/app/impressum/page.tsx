@@ -15,35 +15,26 @@ export default function ImpressumPage() {
             <h1 className="text-center">Impressum</h1>
 
             <section className="mt-8">
-                <h2>Angaben gemäß § 5 TMG</h2>
+                <h2>Angaben gemäß § 5 DDG</h2>
                 <p>
-                    Amod Mulay<br />
-                    Leinweberweg 45<br />
-                    81249 München<br />
+                    LST Amod Mulay<br />
+                    Pippinger Str. 105<br />
+                    81247 München<br />
                     Germany
                 </p>
 
                 <h2 className="mt-8">Kontakt</h2>
                 <p>
-                    E-Mail: themvpletter@gmail.com
+                    E-Mail: <a href="mailto:admin@amodmulay.com" style={{ textDecoration: 'underline' }}>admin@amodmulay.com</a>
                 </p>
 
                 <h2 className="mt-8">Redaktionell verantwortlich</h2>
                 <p>
-                    Amod Mulay<br />
-                    Leinweberweg 45, 81249 München
+                    LST Amod Mulay<br />
+                    Pippinger Str. 105, 81247 München
                 </p>
 
-                <h2 className="mt-8">EU-Streitschlichtung</h2>
-                <p>
-                    Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
-                    <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer" className="text-muted" style={{ textDecoration: 'underline', marginLeft: '0.5rem' }}>
-                        https://ec.europa.eu/consumers/odr/
-                    </a>.
-                    Meine E-Mail-Adresse finden Sie oben im Impressum.
-                </p>
-
-                <h2 className="mt-8">Verbraucherstreitbeilegung/Universalschlichtungsstelle</h2>
+                <h2 className="mt-8" style={{ overflowWrap: 'anywhere' }}>Verbraucherstreitbeilegung/Universalschlichtungsstelle</h2>
                 <p>
                     Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
                 </p>

@@ -127,7 +127,7 @@ export default function HomeContainer({
                             <a href="/info#why" className={styles.quickLink}>Why?</a>
                             <a href="/info#faq" className={styles.quickLink}>FAQ</a>
                             <a href="/info#tips" className={styles.quickLink}>Tips</a>
-                            <a href="mailto:themvpletter@gmail.com" className={styles.quickLink}>Contact</a>
+                            <a href="mailto:admin@amodmulay.com" className={styles.quickLink}>Contact</a>
                         </div>
                     </div>
                     <Presets
